@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rock Paper Scissors</title>
+</head>
+<body>
+
+<h1>Rock, Paper, Scissors!</h1>
+<p>The game will run using pop-up messages.</p>
+
+<script>
+// Ask the user for their choice
+let userChoice = prompt("Choose rock, paper, or scissors:").toLowerCase();
+
+// Computer randomly chooses rock, paper, or scissors
+let randomNumber = Math.random();
+let computerChoice;
+
+if (randomNumber < 0.33) {
+    computerChoice = "rock";
+} else if (randomNumber < 0.66) {
+    computerChoice = "paper";
+} else {
+    computerChoice = "scissors";
+}
+
+// Show both choices
+alert("You chose: " + userChoice + "\nComputer chose: " + computerChoice);
+
+let result = "";
+
+// Decide the winner using ONLY IF statements
+if (userChoice === computerChoice) {
+    result = "It's a draw!";
+}
+
+if (userChoice === "rock" && computerChoice === "scissors") {
+    result = "You win! Rock beats scissors.";
+}
+
+if (userChoice === "rock" && computerChoice === "paper") {
+    result = "You lose! Paper beats rock.";
+}
+
+if (userChoice === "paper" && computerChoice === "rock") {
+    result = "You win! Paper beats rock.";
+}
+
+if (userChoice === "paper" && computerChoice === "scissors") {
+    result = "You lose! Scissors beat paper.";
+}
+
+if (userChoice === "scissors" && computerChoice === "paper") {
+    result = "You win! Scissors beat paper.";
+}
+
+if (userChoice === "scissors" && computerChoice === "rock") {
+    result = "You lose! Rock beats scissors.";
+}
+
+// Show the result
+alert(result);
+</script>
+
+</body>
+</html>
